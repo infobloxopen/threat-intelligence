@@ -1273,5 +1273,30 @@
     "analysis": 2,
     "threat_level_id": 1,
     "timestamp": 1795452450
+  },
+  "b7b84035-77ab-465f-a590-49256be51b65": {
+    "Orgc": {
+      "name": "Infoblox",
+      "uuid": "d1c6a726-f132-4ddc-8180-ce3a5b778e65"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#ff00ff",
+        "local": false,
+        "name": "infoblox",
+        "relationship_type": ""
+      }
+    ],
+    "info": "one_gate_many_payloads_20261201_iocs",
+    "date": "2026-12-01",
+    "analysis": 2,
+    "threat_level_id": 1,
+    "timestamp": 1796078356
   }
 }
