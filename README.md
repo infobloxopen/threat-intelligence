@@ -133,6 +133,8 @@ The indicators in this repo include those relevant to our publications on the th
 
 [Dark Side of the PhaaS: The Backend Services Powering Stolen Device Unlocks](https://www.infoblox.com/blog/threat-intelligence/2026/11/dark-side-of-the-phaas-the-backend-services-powering-stolen-device-unlocks)
 
+[One Gate, Many Payloads: A Dual-Use Kit for Phishing and Remote Access](https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access)
+
 ### Additional Information
 
 Infoblox customers can find additional detailed information about the decision criteria for a given indicator in the `notes`
