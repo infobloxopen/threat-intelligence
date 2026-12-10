@@ -135,6 +135,8 @@ The indicators in this repo include those relevant to our publications on the th
 
 [One Gate, Many Payloads: A Dual-Use Kit for Phishing and Remote Access](https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access)
 
+[Trusted Until the Last Click: The Live Proxy Behind a Fake AI Invite](https://www.infoblox.com/blog/threat-intelligence/2026/12/trusted-until-the-last-click-the-live-proxy-behind-a-fake-ai-invite)
+
 ### Additional Information
 
 Infoblox customers can find additional detailed information about the decision criteria for a given indicator in the `notes`
