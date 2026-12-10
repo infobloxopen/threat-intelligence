@@ -1298,5 +1298,30 @@
     "analysis": 2,
     "threat_level_id": 1,
     "timestamp": 1796078356
+  },
+  "39c01a8b-90c3-4b92-bc20-77756ad24c39": {
+    "Orgc": {
+      "name": "Infoblox",
+      "uuid": "d1c6a726-f132-4ddc-8180-ce3a5b778e65"
+    },
+    "Tag": [
+      {
+        "colour": "#ffffff",
+        "local": false,
+        "name": "tlp:clear",
+        "relationship_type": ""
+      },
+      {
+        "colour": "#ff00ff",
+        "local": false,
+        "name": "infoblox",
+        "relationship_type": ""
+      }
+    ],
+    "info": "trusted_until_the_last_click_20261210_iocs",
+    "date": "2026-12-10",
+    "analysis": 2,
+    "threat_level_id": 1,
+    "timestamp": 1796926990
   }
 }
